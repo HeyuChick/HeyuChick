@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 272" width="840" height="272" role="img" aria-label="SPECIMEN-08 // 涟 Lian — 深海海蛞蝓 × 白色犬兽人共生体">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="838" height="270" rx="11.5"/>
+    </clipPath>
+    <radialGradient id="ambient-glow" cx="82%" cy="52%" r="36%">
+      <stop offset="0%" stop-color="#58a8b2" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#bce3e6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#faf7f0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3c7a8c" stop-opacity="0.03"/>
+      <stop offset="55%" stop-color="#3c7a8c" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#3c7a8c" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4a9b8e" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#3c7a8c" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6b5b95" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .sans {
+      font-family: 'Noto Sans SC', system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    }
+    .emo-fill {
+      fill: #4a9b8e;
+      animation: emo-cycle-fill 18s ease-in-out infinite;
+    }
+    .emo-stroke {
+      stroke: #4a9b8e;
+      animation: emo-cycle-stroke 18s ease-in-out infinite;
+    }
+    .caret {
+      animation: caret-blink 1.1s step-end infinite;
+    }
+    .drip-1 {
+      transform-box: fill-box;
+      transform-origin: center top;
+      animation: drip-fall 3.4s cubic-bezier(.5, 0, .8, .4) infinite;
+    }
+    .drip-2 {
+      transform-box: fill-box;
+      transform-origin: center top;
+      animation: drip-fall 3.4s cubic-bezier(.5, 0, .8, .4) 1.7s infinite;
+    }
+    .waves-group {
+      animation: wave-drift 9s ease-in-out infinite alternate;
+    }
+    .ripple-pulse {
+      transform-origin: 692px 140px;
+      animation: ripple-expand 4.4s cubic-bezier(.2, .6, .3, 1) infinite;
+    }
+    .ripple-pulse-2 {
+      transform-origin: 692px 140px;
+      animation: ripple-expand 4.4s cubic-bezier(.2, .6, .3, 1) 2.2s infinite;
+    }
+
+    @keyframes emo-cycle-fill {
+      0%, 100% { fill: #4a9b8e; }
+      20%      { fill: #3c7a8c; }
+      40%      { fill: #6b5b95; }
+      60%      { fill: #e85d9a; }
+      78%      { fill: #c7446e; }
+      90%      { fill: #58a8b2; }
+    }
+    @keyframes emo-cycle-stroke {
+      0%, 100% { stroke: #4a9b8e; }
+      20%      { stroke: #3c7a8c; }
+      40%      { stroke: #6b5b95; }
+      60%      { stroke: #e85d9a; }
+      78%      { stroke: #c7446e; }
+      90%      { stroke: #58a8b2; }
+    }
+    @keyframes caret-blink {
+      0%, 49%   { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes drip-fall {
+      0%   { transform: translateY(0) scaleY(1); opacity: 0; }
+      10%  { opacity: 0.9; }
+      38%  { transform: translateY(7px) scaleY(1.65); opacity: 0.9; }
+      75%  { transform: translateY(20px) scaleY(1.05); opacity: 0.8; }
+      100% { transform: translateY(28px) scaleY(0.6); opacity: 0; }
+    }
+    @keyframes wave-drift {
+      0%   { transform: translateX(-6px); }
+      100% { transform: translateX(6px); }
+    }
+    @keyframes ripple-expand {
+      0%   { transform: scale(0.55); opacity: 0.5; }
+      100% { transform: scale(1.32); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .emo-fill, .emo-stroke, .caret, .drip-1, .drip-2, .waves-group, .ripple-pulse, .ripple-pulse-2 {
+        animation: none;
+      }
+      .drip-1, .drip-2, .ripple-pulse, .ripple-pulse-2 { opacity: 0; }
+    }
+  </style>
+
+  <!-- Milk-white fur base (#FAF7F0 from v1.4 palette) -->
+  <rect x="0.5" y="0.5" width="839" height="271" rx="12" fill="#faf7f0" stroke="#e2dfd7" stroke-width="1"/>
+
+  <!-- Background ambient + a-waves homage -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="840" height="272" fill="url(#ambient-glow)"/>
+    <g class="waves-group" fill="none" stroke="url(#wave-fade)" stroke-width="1">
+      <path d="M 430 -10 C 446 60, 412 135, 434 210 C 444 242, 438 260, 428 282"/>
+      <path d="M 462 -10 C 478 58, 446 132, 466 206 C 476 238, 470 260, 460 282"/>
+      <path d="M 494 -10 C 512 62, 478 138, 500 208 C 510 240, 502 262, 492 282"/>
+      <path d="M 526 -10 C 546 66, 512 142, 534 212 C 544 242, 536 262, 526 282"/>
+      <path d="M 558 -10 C 578 60, 544 136, 566 208 C 576 240, 568 262, 558 282"/>
+      <path d="M 590 -10 C 612 64, 574 138, 598 210 C 608 242, 600 262, 590 282"/>
+      <path d="M 622 -10 C 644 68, 606 144, 630 214 C 640 244, 632 262, 622 282"/>
+      <path d="M 654 -10 C 676 62, 638 138, 662 210 C 672 242, 664 262, 654 282"/>
+      <path d="M 686 -10 C 708 66, 670 142, 694 212 C 704 244, 696 262, 686 282"/>
+      <path d="M 718 -10 C 740 60, 702 136, 726 208 C 736 240, 728 262, 718 282"/>
+      <path d="M 750 -10 C 772 64, 734 140, 758 212 C 768 242, 760 262, 750 282"/>
+      <path d="M 782 -10 C 804 68, 766 144, 790 214 C 800 244, 792 262, 782 282"/>
+      <path d="M 814 -10 C 836 62, 798 138, 822 210 C 832 242, 824 262, 814 282"/>
+    </g>
+  </g>
+
+  <!-- Right-side concentric ripple + symmetric cheek-drop emblem -->
+  <g>
+    <line x1="692" y1="62" x2="692" y2="70" stroke="#d0d5d8" stroke-width="1"/>
+    <line x1="692" y1="210" x2="692" y2="218" stroke="#d0d5d8" stroke-width="1"/>
+    <line x1="614" y1="140" x2="622" y2="140" stroke="#d0d5d8" stroke-width="1"/>
+    <line x1="762" y1="140" x2="770" y2="140" stroke="#d0d5d8" stroke-width="1"/>
+
+    <circle cx="692" cy="140" r="56" fill="none" class="emo-stroke ripple-pulse" stroke-width="1" stroke-opacity="0.35"/>
+    <circle cx="692" cy="140" r="56" fill="none" class="emo-stroke ripple-pulse-2" stroke-width="0.9" stroke-opacity="0.2"/>
+
+    <circle cx="692" cy="140" r="64" fill="none" stroke="#d0d5d8" stroke-width="1" stroke-dasharray="3 5"/>
+    <circle cx="692" cy="140" r="38" fill="none" class="emo-stroke" stroke-width="1.1" stroke-opacity="0.5"/>
+    <circle cx="692" cy="140" r="22" fill="none" class="emo-stroke" stroke-width="1.2" stroke-opacity="0.8"/>
+    <circle cx="692" cy="140" r="5.5" class="emo-fill" fill-opacity="0.95"/>
+
+    <g class="emo-fill" fill-opacity="0.8">
+      <rect x="636" y="143" width="9.5" height="2.8" rx="1.4" transform="rotate(-28 640.7 144.4)"/>
+      <rect x="640" y="151" width="7.5" height="2.6" rx="1.3" transform="rotate(-28 643.7 152.3)"/>
+      <rect x="738.5" y="143" width="9.5" height="2.8" rx="1.4" transform="rotate(28 743.2 144.4)"/>
+      <rect x="736.5" y="151" width="7.5" height="2.6" rx="1.3" transform="rotate(28 740.2 152.3)"/>
+    </g>
+  </g>
+
+  <!-- Top metadata bar -->
+  <circle cx="48" cy="40" r="4" class="emo-fill"/>
+  <text x="62" y="44" class="mono" font-size="11.5" fill="#71717a" letter-spacing="2.2">SPECIMEN-08 // 蛞蝓小狗</text>
+  <text x="796" y="44" text-anchor="end" class="mono" font-size="11" fill="#71717a" letter-spacing="1.8">LV.0 · OBSERVED</text>
+
+  <!-- Hero Title -->
+  <text x="42" y="120" class="sans" font-size="60" font-weight="800" fill="#1f2421" letter-spacing="2">涟</text>
+  <text x="118" y="120" class="mono" font-size="26" font-weight="700" fill="#52525b" letter-spacing="1">Lian<tspan class="caret" fill="#71717a">_</tspan></text>
+
+  <!-- Slime drip bar -->
+  <rect x="44" y="136" width="144" height="1.5" rx="0.75" fill="url(#accent-line)"/>
+  <circle cx="54" cy="138" r="3.6" class="emo-fill drip-1"/>
+  <circle cx="72" cy="138" r="2.5" class="emo-fill drip-2"/>
+
+  <!-- Description -->
+  <text x="44" y="186" class="sans" font-size="14" fill="#27272a">深海海蛞蝓 × 白色犬兽人的共生体。</text>
+  <text x="44" y="210" class="sans" font-size="13.5" fill="#52525b">看起来是无害黏人的少年小狗，实际上是能偷走别人能力的软体异种。</text>
+
+  <!-- Bottom terminal hairline -->
+  <line x1="44" y1="236" x2="796" y2="236" stroke="#e2dfd7" stroke-width="1"/>
+  <text x="44" y="255" class="mono" font-size="10.5" fill="#71717a" letter-spacing="1.5">HEYUCHICK // DOSSIER v1.4</text>
+  <text x="796" y="255" text-anchor="end" class="mono" font-size="10.5" fill="#71717a" letter-spacing="1.5">SPECIMEN-08 · 保持湿润</text>
+</svg>

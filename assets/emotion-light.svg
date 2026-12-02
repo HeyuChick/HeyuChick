@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 170" width="840" height="170" role="img" aria-label="EMOTION CHROMA // 情绪显色序列：平静 → 放松 → 波动 → 紧张 → 兴奋 → 过载">
+  <defs>
+    <linearGradient id="spectrum-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="20%" stop-color="#4a9b8e"/>
+      <stop offset="40%" stop-color="#3c7a8c"/>
+      <stop offset="60%" stop-color="#6b5b95"/>
+      <stop offset="80%" stop-color="#e85d9a"/>
+      <stop offset="100%" stop-color="#c7446e"/>
+    </linearGradient>
+    <clipPath id="track-clip">
+      <rect x="28" y="48" width="784" height="4" rx="2"/>
+    </clipPath>
+    <linearGradient id="scan-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .sans {
+      font-family: 'Noto Sans SC', system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    }
+    .scanner {
+      animation: sweep 7.2s ease-in-out infinite;
+    }
+    .dot { animation: dot-pulse 7.2s ease-in-out infinite; }
+    .d0 { animation-delay: 0s; }
+    .d1 { animation-delay: 1.2s; }
+    .d2 { animation-delay: 2.4s; }
+    .d3 { animation-delay: 3.6s; }
+    .d4 { animation-delay: 4.8s; }
+    .d5 { animation-delay: 6.0s; }
+
+    @keyframes sweep {
+      0%   { transform: translateX(-110px); }
+      100% { transform: translateX(820px); }
+    }
+    @keyframes dot-pulse {
+      0%, 22%, 100% { opacity: 0.65; }
+      10%           { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .scanner, .dot { animation: none; }
+      .scanner { opacity: 0; }
+      .dot { opacity: 0.9; }
+    }
+  </style>
+
+  <!-- Container (#FAF7F0 milk-white base) -->
+  <rect x="0.5" y="0.5" width="839" height="169" rx="12" fill="#faf7f0" stroke="#e2dfd7" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="28" y="32" class="mono" font-size="11" fill="#52525b" letter-spacing="2">EMOTION CHROMA // 情绪显色序列</text>
+  <text x="812" y="32" text-anchor="end" class="mono" font-size="10.5" fill="#71717a" letter-spacing="1.4">SYNC: EARS · IRIS · MARKS · TIPS · FINS</text>
+
+  <!-- Spectrum track (archive master colors) -->
+  <rect x="28" y="48" width="784" height="4" rx="2" fill="url(#spectrum-bar)" fill-opacity="0.88"/>
+  <g clip-path="url(#track-clip)">
+    <rect x="28" y="48" width="110" height="4" fill="url(#scan-beam)" class="scanner"/>
+  </g>
+
+  <!-- 6 Stage Cards -->
+  <!-- 00 Calm -->
+  <g transform="translate(28, 66)">
+    <rect width="124" height="66" rx="8" fill="#ffffff" stroke="#e5e2da" stroke-width="1"/>
+    <circle cx="15" cy="17" r="4" fill="#94a3b8" class="dot d0"/>
+    <text x="112" y="21" text-anchor="end" class="mono" font-size="10" fill="#a1a1aa">00</text>
+    <text x="12" y="42" class="sans" font-size="13" font-weight="700" fill="#1f2421">平静</text>
+    <text x="112" y="42" text-anchor="end" class="mono" font-size="9.5" fill="#71717a">CALM</text>
+    <text x="12" y="57" class="mono" font-size="9.5" fill="#64748b">#FAF7F0</text>
+  </g>
+
+  <!-- 01 Relaxed -->
+  <g transform="translate(160, 66)">
+    <rect width="124" height="66" rx="8" fill="#ffffff" stroke="#e5e2da" stroke-width="1"/>
+    <circle cx="15" cy="17" r="4" fill="#4a9b8e" class="dot d1"/>
+    <text x="112" y="21" text-anchor="end" class="mono" font-size="10" fill="#a1a1aa">01</text>
+    <text x="12" y="42" class="sans" font-size="13" font-weight="700" fill="#1f2421">放松</text>
+    <text x="112" y="42" text-anchor="end" class="mono" font-size="9.5" fill="#71717a">RELAXED</text>
+    <text x="12" y="57" class="mono" font-size="9.5" fill="#4a9b8e">#4A9B8E</text>
+  </g>
+
+  <!-- 02 Stirred -->
+  <g transform="translate(292, 66)">
+    <rect width="124" height="66" rx="8" fill="#ffffff" stroke="#e5e2da" stroke-width="1"/>
+    <circle cx="15" cy="17" r="4" fill="#3c7a8c" class="dot d2"/>
+    <text x="112" y="21" text-anchor="end" class="mono" font-size="10" fill="#a1a1aa">02</text>
+    <text x="12" y="42" class="sans" font-size="13" font-weight="700" fill="#1f2421">波动</text>
+    <text x="112" y="42" text-anchor="end" class="mono" font-size="9.5" fill="#71717a">STIRRED</text>
+    <text x="12" y="57" class="mono" font-size="9.5" fill="#3c7a8c">#3C7A8C</text>
+  </g>
+
+  <!-- 03 Tense -->
+  <g transform="translate(424, 66)">
+    <rect width="124" height="66" rx="8" fill="#ffffff" stroke="#e5e2da" stroke-width="1"/>
+    <circle cx="15" cy="17" r="4" fill="#6b5b95" class="dot d3"/>
+    <text x="112" y="21" text-anchor="end" class="mono" font-size="10" fill="#a1a1aa">03</text>
+    <text x="12" y="42" class="sans" font-size="13" font-weight="700" fill="#1f2421">紧张</text>
+    <text x="112" y="42" text-anchor="end" class="mono" font-size="9.5" fill="#71717a">TENSE</text>
+    <text x="12" y="57" class="mono" font-size="9.5" fill="#6b5b95">#6B5B95</text>
+  </g>
+
+  <!-- 04 Excited -->
+  <g transform="translate(556, 66)">
+    <rect width="124" height="66" rx="8" fill="#ffffff" stroke="#e5e2da" stroke-width="1"/>
+    <circle cx="15" cy="17" r="4" fill="#e85d9a" class="dot d4"/>
+    <text x="112" y="21" text-anchor="end" class="mono" font-size="10" fill="#a1a1aa">04</text>
+    <text x="12" y="42" class="sans" font-size="13" font-weight="700" fill="#1f2421">兴奋</text>
+    <text x="112" y="42" text-anchor="end" class="mono" font-size="9.5" fill="#71717a">EXCITED</text>
+    <text x="12" y="57" class="mono" font-size="9.5" fill="#e85d9a">#E85D9A</text>
+  </g>
+
+  <!-- 05 Overload -->
+  <g transform="translate(688, 66)">
+    <rect width="124" height="66" rx="8" fill="#ffffff" stroke="#e5e2da" stroke-width="1"/>
+    <circle cx="15" cy="17" r="4" fill="#c7446e" class="dot d5"/>
+    <text x="112" y="21" text-anchor="end" class="mono" font-size="10" fill="#a1a1aa">05</text>
+    <text x="12" y="42" class="sans" font-size="13" font-weight="700" fill="#1f2421">过载</text>
+    <text x="112" y="42" text-anchor="end" class="mono" font-size="9.5" fill="#71717a">OVERLOAD</text>
+    <text x="12" y="57" class="mono" font-size="9.5" fill="#c7446e">#C7446E</text>
+  </g>
+
+  <!-- Footer note -->
+  <text x="28" y="152" class="sans" font-size="10.5" fill="#71717a">同步显色部位：内耳色核 · 双环虹膜 · 双颊对称水痕 · 发缘与尾末 · 显形软鳍</text>
+  <text x="812" y="152" text-anchor="end" class="mono" font-size="10" fill="#71717a">FIXED BASE: #FAF7F0 · #FFB8C6</text>
+</svg>
